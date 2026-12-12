@@ -1,0 +1,9 @@
+{
+  "name": "site-telecall",
+  "version": "1.0.0",
+  "description": "Projeto academico: site de uma empresa de telefonia",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Login | Telecall (projeto acadêmico)</title>
+  <meta name="description" content="Login de demonstração. Projeto acadêmico, sem vínculo com a Telecall.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/tema.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous" defer></script>
+  <script src="assets/js/contas.js" defer></script>
+  <script src="assets/js/comum.js" defer></script>
+  <script src="assets/js/login.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <p class="aviso-academico">Projeto acadêmico, sem vínculo com a Telecall. Não digite dados reais.</p>
+
+  <header class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Telecall</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir ou fechar o menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <nav class="collapse navbar-collapse" id="menu" aria-label="Principal">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+          <li class="nav-item dropdown">
+            <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">CPaaS</button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="cpaas.html">O que é CPaaS</a></li>
+              <li><a class="dropdown-item" href="2fa.html">2FA</a></li>
+              <li><a class="dropdown-item" href="numero-mascara.html">Número Máscara</a></li>
+              <li><a class="dropdown-item" href="google-verified-calls.html">Google Verified Calls</a></li>
+              <li><a class="dropdown-item" href="sms-programavel.html">SMS Programável</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="cadastro.html">Cadastro</a></li>
+        </ul>
+        <div class="form-check form-switch text-white me-lg-4 my-3 my-lg-0">
+          <input class="form-check-input" type="checkbox" role="switch" id="tema">
+          <label class="form-check-label" for="tema">Modo escuro</label>
+        </div>
+        <div class="conta-menu" id="conta-menu"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <form class="cartao" id="form-login">
+      <h1>Entrar</h1>
+      <p class="mensagem" id="mensagem" role="alert"></p>
+      <div class="mb-3">
+        <label class="form-label" for="usuario">Usuário</label>
+        <input class="form-control" type="text" id="usuario" autocomplete="off" autocapitalize="none" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label" for="senha">Senha</label>
+        <div class="campo-senha">
+          <input class="form-control" type="password" id="senha" autocomplete="off" required>
+          <button class="btn btn-sm btn-outline-light" type="button" data-mostrar="senha" aria-label="Mostrar ou ocultar: Senha">Mostrar</button>
+        </div>
+      </div>
+      <div class="d-grid gap-2 mt-4">
+        <button class="btn btn-azul" type="submit">Entrar</button>
+        <button class="btn btn-outline-light" type="button" id="demonstracao">Usar conta de demonstração</button>
+      </div>
+      <p class="mt-4 mb-0 text-center">Não tem uma conta? <a href="cadastro.html">Cadastre-se</a></p>
+    </form>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-md-6">
+          <h2>Sobre este projeto</h2>
+          <p class="mb-0">Trabalho da faculdade de <a href="https://leonidascsnt.github.io">Leônidas Coutinho</a>. A marca, os banners e as imagens dos serviços pertencem à Telecall e aparecem aqui só para fins de estudo. O site da empresa é <a href="https://www.telecall.com">telecall.com</a>.</p>
+        </div>
+        <div class="col-md-5 offset-md-1">
+          <h2>Serviços</h2>
+          <ul class="list-unstyled mb-0">
+            <li class="mb-1"><a href="cpaas.html">O que é CPaaS</a></li>
+            <li class="mb-1"><a href="2fa.html">2FA</a></li>
+            <li class="mb-1"><a href="numero-mascara.html">Número Máscara</a></li>
+            <li class="mb-1"><a href="google-verified-calls.html">Google Verified Calls</a></li>
+            <li class="mb-1"><a href="sms-programavel.html">SMS Programável</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
